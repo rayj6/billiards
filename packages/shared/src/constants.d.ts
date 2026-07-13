@@ -1,0 +1,41 @@
+export declare const LIMITS: {
+    readonly USERNAME_MIN: 3;
+    readonly USERNAME_MAX: 30;
+    readonly DISPLAY_NAME_MIN: 1;
+    readonly DISPLAY_NAME_MAX: 60;
+    readonly BIO_MAX: 300;
+    readonly POST_TEXT_MAX: 5000;
+    readonly COMMENT_TEXT_MAX: 2000;
+    readonly MEETUP_TITLE_MIN: 3;
+    readonly MEETUP_TITLE_MAX: 100;
+    readonly MEETUP_DESCRIPTION_MAX: 2000;
+    readonly MARKETPLACE_NAME_MIN: 2;
+    readonly MARKETPLACE_NAME_MAX: 150;
+    readonly MESSAGE_TEXT_MAX: 10000;
+    readonly MAX_IMAGES_PER_POST: 10;
+    readonly MAX_IMAGES_PER_LISTING: 10;
+    readonly MAX_IMAGE_SIZE_MB: 10;
+    readonly MAX_VIDEO_SIZE_MB: 100;
+    readonly MAX_VOICE_SIZE_MB: 20;
+    readonly MAX_FILE_SIZE_MB: 50;
+    readonly MAX_REPLY_DEPTH: 1;
+    readonly DEFAULT_CURRENCY: "VND";
+    readonly FEED_PAGE_SIZE: 20;
+    readonly MEETUP_PAGE_SIZE: 20;
+    readonly MARKETPLACE_PAGE_SIZE: 20;
+    readonly CHAT_PAGE_SIZE: 50;
+    readonly NOTIFICATION_PAGE_SIZE: 30;
+};
+export declare const RATE_LIMITS: {
+    readonly GENERAL_PER_MINUTE: 120;
+    readonly AUTH_PER_MINUTE: 10;
+    readonly CREATE_POST_PER_HOUR: 10;
+    readonly CREATE_MEETUP_PER_HOUR: 10;
+    readonly JOIN_LEAVE_PER_MINUTE: 30;
+    readonly CREATE_LISTING_PER_DAY: 20;
+    readonly REPORT_PER_DAY: 10;
+    readonly MESSAGE_SEND_PER_MINUTE: 60;
+};
+export declare const RESERVED_USERNAMES: any;
+export declare const USERNAME_REGEX: {};
+//# sourceMappingURL=constants.d.ts.map

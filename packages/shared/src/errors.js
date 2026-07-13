@@ -1,0 +1,35 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.ErrorCode = void 0;
+var ErrorCode;
+(function (ErrorCode) {
+    ErrorCode["UNAUTHORIZED"] = "UNAUTHORIZED";
+    ErrorCode["FORBIDDEN"] = "FORBIDDEN";
+    ErrorCode["USER_BANNED"] = "USER_BANNED";
+    ErrorCode["USER_SUSPENDED"] = "USER_SUSPENDED";
+    ErrorCode["USERNAME_TAKEN"] = "USERNAME_TAKEN";
+    ErrorCode["USERNAME_INVALID"] = "USERNAME_INVALID";
+    ErrorCode["USERNAME_RESERVED"] = "USERNAME_RESERVED";
+    ErrorCode["RESOURCE_NOT_FOUND"] = "RESOURCE_NOT_FOUND";
+    ErrorCode["MEETUP_FULL"] = "MEETUP_FULL";
+    ErrorCode["MEETUP_ALREADY_JOINED"] = "MEETUP_ALREADY_JOINED";
+    ErrorCode["MEETUP_NOT_OPEN"] = "MEETUP_NOT_OPEN";
+    ErrorCode["MEETUP_CANCELLED"] = "MEETUP_CANCELLED";
+    ErrorCode["RANK_NOT_ALLOWED"] = "RANK_NOT_ALLOWED";
+    ErrorCode["CANNOT_LEAVE_AS_HOST"] = "CANNOT_LEAVE_AS_HOST";
+    ErrorCode["CONVERSATION_ACCESS_DENIED"] = "CONVERSATION_ACCESS_DENIED";
+    ErrorCode["MESSAGE_NOT_FOUND"] = "MESSAGE_NOT_FOUND";
+    ErrorCode["MESSAGE_EDIT_NOT_ALLOWED"] = "MESSAGE_EDIT_NOT_ALLOWED";
+    ErrorCode["USER_BLOCKED"] = "USER_BLOCKED";
+    ErrorCode["RATE_LIMITED"] = "RATE_LIMITED";
+    ErrorCode["VALIDATION_ERROR"] = "VALIDATION_ERROR";
+    ErrorCode["ONBOARDING_REQUIRED"] = "ONBOARDING_REQUIRED";
+    ErrorCode["ALREADY_FOLLOWING"] = "ALREADY_FOLLOWING";
+    ErrorCode["NOT_FOLLOWING"] = "NOT_FOLLOWING";
+    ErrorCode["CANNOT_FOLLOW_SELF"] = "CANNOT_FOLLOW_SELF";
+    ErrorCode["DUPLICATE_MESSAGE"] = "DUPLICATE_MESSAGE";
+    ErrorCode["INVALID_MEDIA"] = "INVALID_MEDIA";
+    ErrorCode["UPLOAD_FAILED"] = "UPLOAD_FAILED";
+    ErrorCode["INTERNAL_ERROR"] = "INTERNAL_ERROR";
+})(ErrorCode || (exports.ErrorCode = ErrorCode = {}));
+//# sourceMappingURL=errors.js.map

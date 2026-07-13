@@ -1,0 +1,15 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+
+nodeLinker: hoisted
+
+allowBuilds:
+  '@firebase/util': true
+  '@nestjs/core': true
+  '@scarf/scarf': true
+  protobufjs: true
+
+overrides:
+  react: 19.1.0
+  react-dom: 19.1.0

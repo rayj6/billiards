@@ -1,0 +1,31 @@
+{
+  "name": "ting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Billiards community social app - monorepo",
+  "scripts": {
+    "build": "pnpm -r build",
+    "build:shared": "pnpm --filter @ting/shared build",
+    "build:server": "pnpm --filter @ting/server build",
+    "server:dev": "pnpm --filter @ting/server start:dev",
+    "server:prod": "pnpm --filter @ting/server start:prod",
+    "mobile:start": "pnpm --filter @ting/mobile start",
+    "mobile:android": "pnpm --filter @ting/mobile android",
+    "mobile:ios": "pnpm --filter @ting/mobile ios",
+    "test": "pnpm -r test",
+    "test:server": "pnpm --filter @ting/server test",
+    "test:shared": "pnpm --filter @ting/shared test",
+    "lint": "pnpm -r lint",
+    "firebase:emulators": "cd firebase && firebase emulators:start",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down",
+    "setup:env": "node scripts/setup-env.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@11.9.0",
+  "devDependencies": {
+    "typescript": "5.7.2"
+  }
+}

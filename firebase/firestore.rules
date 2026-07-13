@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Secure by default - all writes go through NestJS Admin SDK
+    match /{document=**} {
+      allow read: if false;
+      allow write: if false;
+    }
+
+    // Users can read their own user document (minimal client reads if needed)
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow write: if false;
+    }
+
+    // Device tokens - users manage their own tokens via API only
+    match /deviceTokens/{tokenId} {
+      allow read, write: if false;
+    }
+  }
+}
